@@ -1,2 +1,0 @@
-Questa repository è un test per imparare i fondamenti di git
-Older version
